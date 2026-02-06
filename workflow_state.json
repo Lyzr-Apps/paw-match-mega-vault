@@ -1,0 +1,29 @@
+{
+  "workflow_name": "PetMatch Adoption Compatibility System",
+  "workflow_pattern": "Manager-Subagent",
+  "created_at": "2026-02-06",
+  "agents": {
+    "manager": {
+      "agent_id": "6985f4ca681396f89627be49",
+      "name": "Compatibility Coordinator",
+      "role": "manager",
+      "description": "Orchestrates the matching workflow by routing adopter data to profiling agents, aggregating compatibility analyses, and generating ranked match recommendations with detailed reasoning"
+    },
+    "sub_agents": [
+      {
+        "agent_id": "6985f48673cbcab1b58f7604",
+        "name": "Adopter Profile Agent",
+        "role": "sub_agent",
+        "description": "Analyzes prospective adopter's lifestyle patterns, personality traits, pet experience level, home environment, activity level, and time availability to create comprehensive adopter profile"
+      },
+      {
+        "agent_id": "6985f4a5dea12af725a89481",
+        "name": "Animal Matcher Agent",
+        "role": "sub_agent",
+        "description": "Evaluates rescue animals' behavioral profiles, special needs, energy levels, and temperament requirements against the adopter profile to calculate compatibility scores with detailed explanations"
+      }
+    ]
+  },
+  "workflow_status": "active",
+  "trigger": "Find My Match button on Assessment Screen"
+}

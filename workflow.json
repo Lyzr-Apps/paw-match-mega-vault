@@ -1,0 +1,59 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Adopter Assessment & Animal Profiles",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "compatibility_coordinator",
+      "type": "Agent",
+      "label": "Compatibility Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "6985f4ca681396f89627be49"
+    },
+    {
+      "id": "adopter_profile_agent",
+      "type": "Agent",
+      "label": "Adopter Profile Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985f48673cbcab1b58f7604"
+    },
+    {
+      "id": "animal_matcher_agent",
+      "type": "Agent",
+      "label": "Animal Matcher Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985f4a5dea12af725a89481"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Ranked Compatibility Matches",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "compatibility_coordinator"
+    },
+    {
+      "source": "compatibility_coordinator",
+      "target": "adopter_profile_agent"
+    },
+    {
+      "source": "compatibility_coordinator",
+      "target": "animal_matcher_agent"
+    },
+    {
+      "source": "adopter_profile_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "animal_matcher_agent",
+      "target": "output_node"
+    }
+  ]
+}

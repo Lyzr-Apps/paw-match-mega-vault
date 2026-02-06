@@ -1,0 +1,52 @@
+{
+  "agent_name": "Adopter Profile Agent",
+  "agent_id": "6985f48673cbcab1b58f7604",
+  "test_message": "Create profile for: Young professional, works from home 3 days/week, active lifestyle (runs daily), lives in apartment with small yard, first-time dog owner, calm personality, moderate noise tolerance, available 2-3 hours daily for pet care.",
+  "expected_purpose": "sub-agent",
+  "timestamp": "2026-02-06T14:07:12.328366",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "adopter_profile": {
+        "lifestyle": {
+          "work_schedule": "remote (3 days/week), on-site (2 days/week)",
+          "travel_frequency": "rare",
+          "daily_routine": "structured"
+        },
+        "personality": {
+          "patience_level": "medium",
+          "energy_preference": "calm",
+          "social_tendencies": "balanced"
+        },
+        "experience": {
+          "level": "first-time",
+          "specific_experience": []
+        },
+        "home_environment": {
+          "housing_type": "apartment",
+          "space_size": "small",
+          "yard_access": true,
+          "yard_size": "small",
+          "restrictions": []
+        },
+        "activity_level": {
+          "overall": "high",
+          "outdoor_time": "moderate"
+        },
+        "time_availability": {
+          "daily_hours": 2.5,
+          "flexibility": "somewhat flexible",
+          "commitment_level": "medium"
+        }
+      },
+      "profile_summary": "This adopter is a young professional with a structured routine, working remotely part of the week. Their highly active lifestyle and daily running suggest compatibility with energetic, exercise-loving dogs. As a first-time dog owner, a breed that is adaptable to apartment living and beginner-friendly is recommended. Medium patience and moderate noise tolerance indicate suitability for calm, low-barking breeds. With 2-3 hours available daily for care, this individual is well-suited to a pet requiring moderate companionship, but not high-dependency or intensive training needs. The small yard provides some outdoor space, but regular outdoor activity will primarily come from walks and runs."
+    },
+    "metadata": {
+      "agent_name": "Adopter Profile Agent",
+      "timestamp": "2024-06-13T16:15:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"adopter_profile\": {\n      \"lifestyle\": {\n        \"work_schedule\": \"remote (3 days/week), on-site (2 days/week)\",\n        \"travel_frequency\": \"rare\",\n        \"daily_routine\": \"structured\"\n      },\n      \"personality\": {\n        \"patience_level\": \"medium\",\n        \"energy_preference\": \"calm\",\n        \"social_tendencies\": \"balanced\"\n      },\n      \"experience\": {\n        \"level\": \"first-time\",\n        \"specific_experience\": []\n      },\n      \"home_environment\": {\n        \"housing_type\": \"apartment\",\n        \"space_size\": \"small\",\n        \"yard_access\": true,\n        \"yard_size\": \"small\",\n        \"restrictions\": []\n      },\n      \"activity_level\": {\n        \"overall\": \"high\",\n        \"outdoor_time\": \"moderate\"\n      },\n      \"time_availability\": {\n        \"daily_hours\": 2.5,\n        \"flexibility\": \"somewhat flexible\",\n        \"commitment_level\": \"medium\"\n      }\n    },\n    \"profile_summary\": \"This adopter is a young professional with a structured routine, working remotely part of the week. Their highly active lifestyle and daily running suggest compatibility with energetic, exercise-loving dogs. As a first-time dog owner, a breed that is adaptable to apartment living and beginner-friendly is recommended. Medium patience and moderate noise tolerance indicate suitability for calm, low-barking breeds. With 2-3 hours available daily for care, this individual is well-suited to a pet requiring moderate companionship, but not high-dependency or intensive training needs. The small yard provides some outdoor space, but regular outdoor activity will primarily come from walks and runs.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Adopter Profile Agent\",\n    \"timestamp\": \"2024-06-13T16:15:00Z\"\n  }\n}"
+}

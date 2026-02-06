@@ -1,0 +1,134 @@
+{
+  "agent_name": "Animal Matcher Agent",
+  "agent_id": "6985f4a5dea12af725a89481",
+  "test_message": "Match this adopter profile against animals: Adopter - first-time owner, active, apartment with yard, moderate noise tolerance. Animals: 1) Max - 3yo Labrador, high energy, needs experienced owner. 2) Luna - 5yo senior cat, low energy, apartment-friendly. 3) Bella - 2yo mixed breed, medium energy, first-time owner friendly.",
+  "expected_purpose": "sub-agent",
+  "timestamp": "2026-02-06T14:07:33.487150",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "animal_matches": [
+        {
+          "animal_name": "Max",
+          "animal_id": "",
+          "compatibility_score": 55,
+          "compatibility_breakdown": {
+            "lifestyle_fit": {
+              "score": 75,
+              "explanation": "Adopter is active and has a yard, which fits the needs of a high-energy dog like Max."
+            },
+            "energy_match": {
+              "score": 80,
+              "explanation": "High energy level of Max is compatible with the adopter's active lifestyle."
+            },
+            "environment_suitability": {
+              "score": 70,
+              "explanation": "Apartment with yard is suitable for Max, but high-energy dogs often need more space and stimulation."
+            },
+            "experience_alignment": {
+              "score": 30,
+              "explanation": "Max requires an experienced owner, but the adopter is a first-time pet parent, which poses a challenge."
+            },
+            "special_needs_compatibility": {
+              "score": 20,
+              "explanation": "Max's training and behavioral needs may be overwhelming for an inexperienced owner."
+            }
+          },
+          "top_compatibility_factors": [
+            "Active adopter matches Max\u2019s energy",
+            "Yard provides some needed outdoor space",
+            "Suitably tolerant noise environment"
+          ],
+          "potential_challenges": [
+            "Max requires experienced handling",
+            "Potential for behavioral issues without structured training",
+            "May overwhelm first-time owner"
+          ],
+          "recommendation": "not recommended"
+        },
+        {
+          "animal_name": "Luna",
+          "animal_id": "",
+          "compatibility_score": 78,
+          "compatibility_breakdown": {
+            "lifestyle_fit": {
+              "score": 60,
+              "explanation": "While the adopter is active, Luna is a low-energy senior cat and may not engage in much activity."
+            },
+            "energy_match": {
+              "score": 50,
+              "explanation": "Adopter's active lifestyle may not fully align with Luna\u2019s preference for calm and rest."
+            },
+            "environment_suitability": {
+              "score": 95,
+              "explanation": "Apartment with yard is more than sufficient; Luna is apartment-friendly."
+            },
+            "experience_alignment": {
+              "score": 95,
+              "explanation": "Luna's easygoing demeanor is ideal for a first-time pet parent."
+            },
+            "special_needs_compatibility": {
+              "score": 90,
+              "explanation": "No significant behavioral or medical needs; senior status may require standard age-related care."
+            }
+          },
+          "top_compatibility_factors": [
+            "Excellent match for first-time owner",
+            "Calm temperament suits apartment living",
+            "Minimal special needs"
+          ],
+          "potential_challenges": [
+            "Mismatch with adopter\u2019s active lifestyle",
+            "Adopter may desire a more energetic companion"
+          ],
+          "recommendation": "recommended"
+        },
+        {
+          "animal_name": "Bella",
+          "animal_id": "",
+          "compatibility_score": 90,
+          "compatibility_breakdown": {
+            "lifestyle_fit": {
+              "score": 95,
+              "explanation": "Active adopter and yard are great for Bella\u2019s medium energy level."
+            },
+            "energy_match": {
+              "score": 90,
+              "explanation": "Bella\u2019s medium energy is highly compatible with an active first-time owner."
+            },
+            "environment_suitability": {
+              "score": 90,
+              "explanation": "Apartment living with a yard is well suited for Bella."
+            },
+            "experience_alignment": {
+              "score": 95,
+              "explanation": "Bella is noted as first-time owner friendly, making transition smooth."
+            },
+            "special_needs_compatibility": {
+              "score": 80,
+              "explanation": "No significant medical or behavioral needs reported."
+            }
+          },
+          "top_compatibility_factors": [
+            "First-time owner friendly",
+            "Active lifestyle and yard match energy needs",
+            "No major special or behavioral needs"
+          ],
+          "potential_challenges": [
+            "May require basic training/adjustment as with all young dogs"
+          ],
+          "recommendation": "highly recommended"
+        }
+      ],
+      "overall_analysis": "Bella offers the strongest compatibility, being a first-time owner friendly, medium energy dog well-suited to both the adopter\u2019s active lifestyle and apartment with yard. Luna is recommended for a calmer home but may not provide the activity level the adopter desires. Max is not recommended due to his need for experienced handling and potential behavioral challenges for a novice adopter."
+    },
+    "metadata": {
+      "agent_name": "Animal Matcher Agent",
+      "timestamp": "2024-06-21T16:43:45Z",
+      "animals_evaluated": 3
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"animal_matches\": [\n      {\n        \"animal_name\": \"Max\",\n        \"animal_id\": \"\",\n        \"compatibility_score\": 55,\n        \"compatibility_breakdown\": {\n          \"lifestyle_fit\": {\n            \"score\": 75,\n            \"explanation\": \"Adopter is active and has a yard, which fits the needs of a high-energy dog like Max.\"\n          },\n          \"energy_match\": {\n            \"score\": 80,\n            \"explanation\": \"High energy level of Max is compatible with the adopter's active lifestyle.\"\n          },\n          \"environment_suitability\": {\n            \"score\": 70,\n            \"explanation\": \"Apartment with yard is suitable for Max, but high-energy dogs often need more space and stimulation.\"\n          },\n          \"experience_alignment\": {\n            \"score\": 30,\n            \"explanation\": \"Max requires an experienced owner, but the adopter is a first-time pet parent, which poses a challenge.\"\n          },\n          \"special_needs_compatibility\": {\n            \"score\": 20,\n            \"explanation\": \"Max's training and behavioral needs may be overwhelming for an inexperienced owner.\"\n          }\n        },\n        \"top_compatibility_factors\": [\n          \"Active adopter matches Max\u2019s energy\",\n          \"Yard provides some needed outdoor space\",\n          \"Suitably tolerant noise environment\"\n        ],\n        \"potential_challenges\": [\n          \"Max requires experienced handling\",\n          \"Potential for behavioral issues without structured training\",\n          \"May overwhelm first-time owner\"\n        ],\n        \"recommendation\": \"not recommended\"\n      },\n      {\n        \"animal_name\": \"Luna\",\n        \"animal_id\": \"\",\n        \"compatibility_score\": 78,\n        \"compatibility_breakdown\": {\n          \"lifestyle_fit\": {\n            \"score\": 60,\n            \"explanation\": \"While the adopter is active, Luna is a low-energy senior cat and may not engage in much activity.\"\n          },\n          \"energy_match\": {\n            \"score\": 50,\n            \"explanation\": \"Adopter's active lifestyle may not fully align with Luna\u2019s preference for calm and rest.\"\n          },\n          \"environment_suitability\": {\n            \"score\": 95,\n            \"explanation\": \"Apartment with yard is more than sufficient; Luna is apartment-friendly.\"\n          },\n          \"experience_alignment\": {\n            \"score\": 95,\n            \"explanation\": \"Luna's easygoing demeanor is ideal for a first-time pet parent.\"\n          },\n          \"special_needs_compatibility\": {\n            \"score\": 90,\n            \"explanation\": \"No significant behavioral or medical needs; senior status may require standard age-related care.\"\n          }\n        },\n        \"top_compatibility_factors\": [\n          \"Excellent match for first-time owner\",\n          \"Calm temperament suits apartment living\",\n          \"Minimal special needs\"\n        ],\n        \"potential_challenges\": [\n          \"Mismatch with adopter\u2019s active lifestyle\",\n          \"Adopter may desire a more energetic companion\"\n        ],\n        \"recommendation\": \"recommended\"\n      },\n      {\n        \"animal_name\": \"Bella\",\n        \"animal_id\": \"\",\n        \"compatibility_score\": 90,\n        \"compatibility_breakdown\": {\n          \"lifestyle_fit\": {\n            \"score\": 95,\n            \"explanation\": \"Active adopter and yard are great for Bella\u2019s medium energy level.\"\n          },\n          \"energy_match\": {\n            \"score\": 90,\n            \"explanation\": \"Bella\u2019s medium energy is highly compatible with an active first-time owner.\"\n          },\n          \"environment_suitability\": {\n            \"score\": 90,\n            \"explanation\": \"Apartment living with a yard is well suited for Bella.\"\n          },\n          \"experience_alignment\": {\n            \"score\": 95,\n            \"explanation\": \"Bella is noted as first-time owner friendly, making transition smooth.\"\n          },\n          \"special_needs_compatibility\": {\n            \"score\": 80,\n            \"explanation\": \"No significant medical or behavioral needs reported.\"\n          }\n        },\n        \"top_compatibility_factors\": [\n          \"First-time owner friendly\",\n          \"Active lifestyle and yard match energy needs\",\n          \"No major special or behavioral needs\"\n        ],\n        \"potential_challenges\": [\n          \"May require basic training/adjustment as with all young dogs\"\n        ],\n        \"recommendation\": \"highly recommended\"\n      }\n    ],\n    \"overall_analysis\": \"Bella offers the strongest compatibility, being a first-time owner friendly, medium energy dog well-suited to both the adopter\u2019s active lifestyle and apartment with yard. Luna is recommended for a calmer home but may not provide the activity level the adopter desires. Max is not recommended due to his need for experienced handling and potential behavioral challenges for a novice adopter.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Animal Matcher Agent\",\n    \"timestamp\": \"2024-06-21T16:43:45Z\",\n    \"animals_evaluated\": 3\n  }\n}"
+}

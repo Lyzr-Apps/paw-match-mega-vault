@@ -1,0 +1,403 @@
+{
+  "agent_name": "Compatibility Coordinator",
+  "agent_id": "6985f4ca681396f89627be49",
+  "agent_purpose": "pet_adoption_matching_coordinator",
+  "description": "Orchestrates the complete pet matching workflow, coordinating sub-agents to generate ranked match recommendations with detailed compatibility analyses and success tips",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "adopter_summary": {
+        "profile_overview": "string",
+        "key_characteristics": [
+          "string"
+        ]
+      },
+      "ranked_matches": [
+        {
+          "rank": "number",
+          "animal_name": "string",
+          "animal_id": "string",
+          "compatibility_percentage": "number",
+          "overall_recommendation": "string",
+          "top_compatibility_factors": [
+            "string"
+          ],
+          "detailed_breakdown": {
+            "lifestyle_fit": {
+              "score": "number",
+              "explanation": "string"
+            },
+            "energy_match": {
+              "score": "number",
+              "explanation": "string"
+            },
+            "environment_suitability": {
+              "score": "number",
+              "explanation": "string"
+            },
+            "experience_alignment": {
+              "score": "number",
+              "explanation": "string"
+            },
+            "special_needs_compatibility": {
+              "score": "number",
+              "explanation": "string"
+            }
+          },
+          "potential_challenges": [
+            "string"
+          ],
+          "success_tips": [
+            "string"
+          ]
+        }
+      ],
+      "matching_summary": {
+        "total_animals_evaluated": "number",
+        "highly_compatible_count": "number",
+        "recommended_count": "number",
+        "overall_assessment": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "sub_agents_consulted": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "adopter_summary": {
+        "profile_overview": "This adopter is a young, active professional who works from home part-time, has a structured daily routine, and enjoys regular exercise. They live in an apartment with a small yard and have a calm personality with moderate noise tolerance. As a first-time dog owner, they are highly committed but may benefit from pets suited to new owners and manageable living environments.",
+        "key_characteristics": [
+          "Active lifestyle (daily runner)",
+          "Works from home 3 days/week",
+          "First-time dog owner",
+          "Lives in apartment with small yard",
+          "Calm personality, moderate noise tolerance"
+        ]
+      },
+      "ranked_matches": [
+        {
+          "rank": 1,
+          "animal_name": "Bella",
+          "animal_id": "",
+          "compatibility_percentage": 92,
+          "overall_recommendation": "highly recommended",
+          "top_compatibility_factors": [
+            "Excellent for first-time owners",
+            "Balances energy needs with calmness indoors",
+            "Playful and sociable",
+            "Well-suited to apartment lifestyle"
+          ],
+          "detailed_breakdown": {
+            "lifestyle_fit": {
+              "score": 95,
+              "explanation": "Bella\u2019s playful but calm demeanor indoors is a strong match for an active owner seeking a companion in an apartment with some outdoor space."
+            },
+            "energy_match": {
+              "score": 90,
+              "explanation": "Medium energy is ideal for someone active but not seeking the demands of a very high-energy dog."
+            },
+            "environment_suitability": {
+              "score": 90,
+              "explanation": "Bella is suited to apartments with small yards and is adaptable to moderate space."
+            },
+            "experience_alignment": {
+              "score": 100,
+              "explanation": "Bella is suitable for first-time owners and will likely be easier to manage and bond with."
+            },
+            "special_needs_compatibility": {
+              "score": 85,
+              "explanation": "Bella has no known special needs, minimizing care concerns."
+            }
+          },
+          "potential_challenges": [
+            "Will require regular exercise despite moderate energy",
+            "May need introductory training and adjustment to new environment"
+          ],
+          "success_tips": [
+            "Establish a daily exercise/play routine for physical and mental stimulation.",
+            "Enroll in basic obedience classes to build confidence as a first-time owner.",
+            "Maintain consistency in training and boundaries, especially indoors."
+          ]
+        },
+        {
+          "rank": 2,
+          "animal_name": "Luna",
+          "animal_id": "",
+          "compatibility_percentage": 79,
+          "overall_recommendation": "recommended",
+          "top_compatibility_factors": [
+            "Ideal for apartment environments",
+            "Minimal care demands",
+            "Very quiet (matches calm personality and moderate noise tolerance)",
+            "Perfect for first-time owner"
+          ],
+          "detailed_breakdown": {
+            "lifestyle_fit": {
+              "score": 80,
+              "explanation": "Luna is perfectly suited for apartment living and the adopter\u2019s calmer personality, although the adopter is seeking a dog."
+            },
+            "energy_match": {
+              "score": 75,
+              "explanation": "Luna\u2019s low energy fits the home environment but may not fully satisfy the adopter\u2019s active lifestyle."
+            },
+            "environment_suitability": {
+              "score": 95,
+              "explanation": "A small apartment with minimal yard is ideal for Luna."
+            },
+            "experience_alignment": {
+              "score": 85,
+              "explanation": "As a low-maintenance pet, Luna is a great match for a first-time pet owner."
+            },
+            "special_needs_compatibility": {
+              "score": 80,
+              "explanation": "Luna requires little special attention, which suits a new owner well."
+            }
+          },
+          "potential_challenges": [
+            "Adopter may prefer a dog for companionship and activity",
+            "Low energy may not fully engage adopter\u2019s active lifestyle"
+          ],
+          "success_tips": [
+            "Provide vertical enrichment (cat trees, perches) to keep Luna mentally stimulated.",
+            "Create a quiet, comfortable spot for Luna to retreat.",
+            "Schedule regular play sessions to bond and give enrichment."
+          ]
+        },
+        {
+          "rank": 3,
+          "animal_name": "Max",
+          "animal_id": "",
+          "compatibility_percentage": 56,
+          "overall_recommendation": "possible with adjustments",
+          "top_compatibility_factors": [
+            "Active adopter matches Max's exercise needs",
+            "Works from home allows for more interaction",
+            "Small yard is a partial benefit"
+          ],
+          "detailed_breakdown": {
+            "lifestyle_fit": {
+              "score": 65,
+              "explanation": "Max matches well with the active lifestyle and small yard, but may need more space and exercise than the adopter can consistently provide due to work commitments."
+            },
+            "energy_match": {
+              "score": 60,
+              "explanation": "The adopter is active, which aligns with Max\u2019s high energy, but a first-time owner may find it challenging to appropriately channel Max\u2019s energy."
+            },
+            "environment_suitability": {
+              "score": 55,
+              "explanation": "An apartment with a small yard is possible, but high-energy Labradors benefit from larger spaces and frequent outdoor time."
+            },
+            "experience_alignment": {
+              "score": 40,
+              "explanation": "Max needs an experienced owner, while the adopter is a first-time dog owner, leading to significant training and management challenges."
+            },
+            "special_needs_compatibility": {
+              "score": 60,
+              "explanation": "No notable special needs, but management of energy and training needs could overwhelm a first-time owner."
+            }
+          },
+          "potential_challenges": [
+            "High training and exercise requirements exceed first-time owner capacity",
+            "Possible difficulties with apartment living",
+            "Risk of behavioral issues from under-stimulation",
+            "Noise and exuberance could challenge adopter\u2019s noise tolerance"
+          ],
+          "success_tips": [
+            "Engage a certified dog trainer or attend group obedience classes early.",
+            "Commit to multiple long walks or runs daily, plus mental enrichment.",
+            "Use interactive toys to minimize boredom indoors."
+          ]
+        }
+      ],
+      "matching_summary": {
+        "total_animals_evaluated": 3,
+        "highly_compatible_count": 1,
+        "recommended_count": 2,
+        "overall_assessment": "Bella is the optimal match, meeting both lifestyle and experience criteria for this adopter. Luna offers a low-effort, calm companion if the adopter is open to a cat. Max could be considered only if the adopter is dedicated to extensive training and exercise, but is a stretch fit for a first-time owner living in an apartment."
+      }
+    },
+    "metadata": {
+      "agent_name": "Compatibility Coordinator",
+      "timestamp": "2024-06-18T18:19:16Z",
+      "sub_agents_consulted": [
+        "Adopter Profile Agent",
+        "Animal Matcher Agent"
+      ]
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T14:06:54.326584",
+  "test_message_used": "Hello, provide a sample response",
+  "test_error": "Agent test timed out after 30 seconds",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "adopter_summary": {
+        "profile_overview": "This adopter is a young, active professional who works from home part-time, has a structured daily routine, and enjoys regular exercise. They live in an apartment with a small yard and have a calm personality with moderate noise tolerance. As a first-time dog owner, they are highly committed but may benefit from pets suited to new owners and manageable living environments.",
+        "key_characteristics": [
+          "Active lifestyle (daily runner)",
+          "Works from home 3 days/week",
+          "First-time dog owner",
+          "Lives in apartment with small yard",
+          "Calm personality, moderate noise tolerance"
+        ]
+      },
+      "ranked_matches": [
+        {
+          "rank": 1,
+          "animal_name": "Bella",
+          "animal_id": "",
+          "compatibility_percentage": 92,
+          "overall_recommendation": "highly recommended",
+          "top_compatibility_factors": [
+            "Excellent for first-time owners",
+            "Balances energy needs with calmness indoors",
+            "Playful and sociable",
+            "Well-suited to apartment lifestyle"
+          ],
+          "detailed_breakdown": {
+            "lifestyle_fit": {
+              "score": 95,
+              "explanation": "Bella\u2019s playful but calm demeanor indoors is a strong match for an active owner seeking a companion in an apartment with some outdoor space."
+            },
+            "energy_match": {
+              "score": 90,
+              "explanation": "Medium energy is ideal for someone active but not seeking the demands of a very high-energy dog."
+            },
+            "environment_suitability": {
+              "score": 90,
+              "explanation": "Bella is suited to apartments with small yards and is adaptable to moderate space."
+            },
+            "experience_alignment": {
+              "score": 100,
+              "explanation": "Bella is suitable for first-time owners and will likely be easier to manage and bond with."
+            },
+            "special_needs_compatibility": {
+              "score": 85,
+              "explanation": "Bella has no known special needs, minimizing care concerns."
+            }
+          },
+          "potential_challenges": [
+            "Will require regular exercise despite moderate energy",
+            "May need introductory training and adjustment to new environment"
+          ],
+          "success_tips": [
+            "Establish a daily exercise/play routine for physical and mental stimulation.",
+            "Enroll in basic obedience classes to build confidence as a first-time owner.",
+            "Maintain consistency in training and boundaries, especially indoors."
+          ]
+        },
+        {
+          "rank": 2,
+          "animal_name": "Luna",
+          "animal_id": "",
+          "compatibility_percentage": 79,
+          "overall_recommendation": "recommended",
+          "top_compatibility_factors": [
+            "Ideal for apartment environments",
+            "Minimal care demands",
+            "Very quiet (matches calm personality and moderate noise tolerance)",
+            "Perfect for first-time owner"
+          ],
+          "detailed_breakdown": {
+            "lifestyle_fit": {
+              "score": 80,
+              "explanation": "Luna is perfectly suited for apartment living and the adopter\u2019s calmer personality, although the adopter is seeking a dog."
+            },
+            "energy_match": {
+              "score": 75,
+              "explanation": "Luna\u2019s low energy fits the home environment but may not fully satisfy the adopter\u2019s active lifestyle."
+            },
+            "environment_suitability": {
+              "score": 95,
+              "explanation": "A small apartment with minimal yard is ideal for Luna."
+            },
+            "experience_alignment": {
+              "score": 85,
+              "explanation": "As a low-maintenance pet, Luna is a great match for a first-time pet owner."
+            },
+            "special_needs_compatibility": {
+              "score": 80,
+              "explanation": "Luna requires little special attention, which suits a new owner well."
+            }
+          },
+          "potential_challenges": [
+            "Adopter may prefer a dog for companionship and activity",
+            "Low energy may not fully engage adopter\u2019s active lifestyle"
+          ],
+          "success_tips": [
+            "Provide vertical enrichment (cat trees, perches) to keep Luna mentally stimulated.",
+            "Create a quiet, comfortable spot for Luna to retreat.",
+            "Schedule regular play sessions to bond and give enrichment."
+          ]
+        },
+        {
+          "rank": 3,
+          "animal_name": "Max",
+          "animal_id": "",
+          "compatibility_percentage": 56,
+          "overall_recommendation": "possible with adjustments",
+          "top_compatibility_factors": [
+            "Active adopter matches Max's exercise needs",
+            "Works from home allows for more interaction",
+            "Small yard is a partial benefit"
+          ],
+          "detailed_breakdown": {
+            "lifestyle_fit": {
+              "score": 65,
+              "explanation": "Max matches well with the active lifestyle and small yard, but may need more space and exercise than the adopter can consistently provide due to work commitments."
+            },
+            "energy_match": {
+              "score": 60,
+              "explanation": "The adopter is active, which aligns with Max\u2019s high energy, but a first-time owner may find it challenging to appropriately channel Max\u2019s energy."
+            },
+            "environment_suitability": {
+              "score": 55,
+              "explanation": "An apartment with a small yard is possible, but high-energy Labradors benefit from larger spaces and frequent outdoor time."
+            },
+            "experience_alignment": {
+              "score": 40,
+              "explanation": "Max needs an experienced owner, while the adopter is a first-time dog owner, leading to significant training and management challenges."
+            },
+            "special_needs_compatibility": {
+              "score": 60,
+              "explanation": "No notable special needs, but management of energy and training needs could overwhelm a first-time owner."
+            }
+          },
+          "potential_challenges": [
+            "High training and exercise requirements exceed first-time owner capacity",
+            "Possible difficulties with apartment living",
+            "Risk of behavioral issues from under-stimulation",
+            "Noise and exuberance could challenge adopter\u2019s noise tolerance"
+          ],
+          "success_tips": [
+            "Engage a certified dog trainer or attend group obedience classes early.",
+            "Commit to multiple long walks or runs daily, plus mental enrichment.",
+            "Use interactive toys to minimize boredom indoors."
+          ]
+        }
+      ],
+      "matching_summary": {
+        "total_animals_evaluated": 3,
+        "highly_compatible_count": 1,
+        "recommended_count": 2,
+        "overall_assessment": "Bella is the optimal match, meeting both lifestyle and experience criteria for this adopter. Luna offers a low-effort, calm companion if the adopter is open to a cat. Max could be considered only if the adopter is dedicated to extensive training and exercise, but is a stretch fit for a first-time owner living in an apartment."
+      }
+    },
+    "metadata": {
+      "agent_name": "Compatibility Coordinator",
+      "timestamp": "2024-06-18T18:19:16Z",
+      "sub_agents_consulted": [
+        "Adopter Profile Agent",
+        "Animal Matcher Agent"
+      ]
+    }
+  },
+  "test_passed": true
+}
